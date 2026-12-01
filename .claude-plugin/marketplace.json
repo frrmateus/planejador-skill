@@ -1,0 +1,11 @@
+{
+  "name": "orbi",
+  "owner": { "name": "Orbi Martec" },
+  "plugins": [
+    {
+      "name": "planejador",
+      "source": "./plugin",
+      "description": "Skill /pesquisa para o Planejamento de Comunicação."
+    }
+  ]
+}
